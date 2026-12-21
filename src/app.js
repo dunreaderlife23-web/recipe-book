@@ -7,3 +7,5 @@ function render() {
 }
 
 render();
+
+document.getElementById('login').addEventListener('click', () => alert('登录功能开发中'));
